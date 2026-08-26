@@ -1,13 +1,13 @@
 .navbar {
   background-color: yellow;
   width: 100%;
-  height: 100px;
+  height: 120px;
   display: grid;
   grid-template-columns: 1fr 2fr;
 }
 
 .logo-side {
-  background-color: #f5eeee;
+  background-color: #fff;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -43,7 +43,58 @@
   font-family: "Courgette", cursive;
   font-size: 18px;
 }
-.phone-number,
+.phone,
 .shopping {
+  display: flex;
   color: #fff;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.phone {
+  background-color: #d79366;
+  width: 200px;
+  height: 45px;
+  align-items: center;
+  border-radius: 3px;
+}
+
+.phone-icon {
+  background-color: #eab28d;
+  width: 40px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 25px;
+  border-radius: 3px;
+}
+.phone p {
+  margin-left: 15px;
+}
+
+.shopping p {
+  color: #6f695f;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.shopping-cart-icon {
+  position: relative;
+}
+
+.cart-badge {
+  width: 15px;
+  height: 15px;
+  background-color: #eab28d;
+  border-radius: 50%;
+  position: absolute;
+  top: -13px;
+  right: -10px;
+
+  padding: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
 }
