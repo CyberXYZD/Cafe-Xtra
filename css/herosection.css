@@ -1,0 +1,92 @@
+.hero-section{
+    width: 100%;
+    height: 600px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  
+}
+
+
+.hero-left{
+    width: 100%;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 0 0 120px;
+    gap: 30px;
+    margin-top: 10%;   
+  
+}
+.slogan h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 65px;
+}
+.slogan span{
+    color: #E9B18C;
+}
+.slogan-coffee p{
+    font-weight: 500;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.coffee-btn{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    padding-right: 100px;
+    gap: 40px;
+}
+
+.view,.reserve{
+width: auto;
+height: auto;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 20px;
+border-radius: 3px;
+}
+
+.view{
+    background-color: #484235;
+    color: #fff;
+}
+
+.reserve{
+    background-color: #E9B18C;
+    color: #fff;
+}
+
+
+.view i, .reserve i{
+    width: 20px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+
+}
+
+
+.view-btn,.reserve-btn{
+    width: 180px;
+    height: 50px;
+    border: none;
+    border-radius: 3px;
+}
+
+.view-btn{
+background-color: rgb(11, 9, 9);
+color: #fff;
+font-size: 16px;
+}
+
+.reserve-btn{
+background-color: #E5A072;
+color: #fff;
+font-size: 16px;
+}
+
+.hero-right{
+    padding-left: 40px;
+}

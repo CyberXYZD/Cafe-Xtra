@@ -1,0 +1,108 @@
+.cafe-head{
+  width: 100%;
+  height: 140px;
+  background-color: #fff;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+.cafe-logo{
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cafe-logo img{
+ width: 200px;
+ height: auto;
+}
+
+.navbar{
+  width: 100%;
+  height: auto;
+  background-color: #1A1302;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.phone,.cart{
+  display: flex;
+  align-items: center;
+ 
+  
+}
+.phone{
+  background-color: #E5A072;
+  width: 220px;
+  height: 45px;
+  border-radius: 3px;
+
+}
+
+
+.phone-icon{
+  background-color: #E9B18C;
+  padding: 5px;
+  height: 100%;        
+  width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+}
+.phone-text span{
+  color: #fff;
+  font-size: 14px;
+}
+
+.phone-text {
+    padding-left: 15px; 
+}
+
+
+.cart-icon{
+  background-color: transparent;
+  padding: 2px;
+  height: 100%;        
+  width: 35px;
+  position: relative;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  
+}
+.badge{
+  position: absolute;
+  top: -13px;
+  left: 20px;
+  width: 16px;
+  height: 16px;
+  background-color: #E9B18C;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  font-size: 10px;
+}
+.cart-text span{
+  color: #fff;
+  font-size: 14px;
+  font-size: 16px;
+}
