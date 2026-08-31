@@ -1,41 +1,40 @@
-.navbar {
+.cafe-head {
   width: 100%;
-  height: 120px;
+  height: 140px;
+  background-color: #fff;
   display: grid;
   grid-template-columns: 1fr 2fr;
 }
 
-.logo-side {
-  background-color: #fff;
+.cafe-logo {
+  width: 100%;
+  height: auto;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
 }
 .cafe-logo img {
-  width: 80px;
+  width: 200px;
   height: auto;
-  mix-blend-mode: multiply; /* this is used for image background-color transpent; */
-}
-.cafe-text {
-  font-family: "Courgette", cursive;
 }
 
-.nav-side {
+.navbar {
+  width: 100%;
+  height: auto;
   background-color: #1a1302;
   display: flex;
-  justify-content: space-evenly;
   align-items: center;
-}
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-.nav-links li {
-  list-style: none;
+  justify-content: space-around;
+  flex-wrap: wrap;
 }
 
-.nav-links a {
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
   text-decoration: none;
   color: #fff;
   font-weight: 400;
@@ -50,50 +49,64 @@
   cursor: pointer;
 }
 
-.phone {
-  background-color: #d79366;
-  width: 200px;
-  height: 45px;
+.phone,
+.cart {
+  display: flex;
   align-items: center;
+}
+.phone {
+  background-color: #e5a072;
+  width: 220px;
+  height: 45px;
   border-radius: 3px;
 }
 
 .phone-icon {
-  background-color: #eab28d;
-  width: 40px;
+  background-color: #e9b18c;
+  padding: 5px;
   height: 100%;
+  width: 45px;
   display: flex;
-  justify-content: center;
   align-items: center;
-  padding: 0 25px;
+  justify-content: center;
   border-radius: 3px;
 }
-.phone p {
-  margin-left: 15px;
+.phone-text span {
+  color: #fff;
+  font-size: 14px;
 }
 
-.shopping p {
-  color: #6f695f;
-  font-size: 16px;
-  text-transform: uppercase;
+.phone-text {
+  padding-left: 15px;
 }
 
-.shopping-cart-icon {
+.cart-icon {
+  background-color: transparent;
+  padding: 2px;
+  height: 100%;
+  width: 35px;
   position: relative;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
 }
-
-.cart-badge {
-  width: 15px;
-  height: 15px;
-  background-color: #eab28d;
-  border-radius: 50%;
+.badge {
   position: absolute;
   top: -13px;
-  right: -10px;
-
-  padding: 4px;
+  left: 20px;
+  width: 16px;
+  height: 16px;
+  background-color: #e9b18c;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 12px;
+  border-radius: 100%;
+  font-size: 10px;
+}
+.cart-text span {
+  color: #fff;
+  font-size: 14px;
+  font-size: 16px;
 }
