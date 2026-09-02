@@ -1,12 +1,65 @@
+/*
+  --- 01 Typography System
+  -Font Size(px)
+  10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+
+  -Font Family
+  Google Font :Roboto
+  -	Clicker Script
+  default : sans-serif
+  -Font Weight
+  default : 400
+  heading-primary : 700
+  -Line Height
+  default : 1
+  heading-primary : 1.1
+  --- 02 Color
+  -Primary :#01E281 ;
+  -Tints : ,
+  -Shades : ,
+  -Accents
+  -Grays : #555 ;
+  --- 03 Shadow
+  --- 04 Border Radius
+  default : 9px;
+  -Spacing System(px)
+  2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+*/
+
 @import url(navbar.css);
 @import url(herosection.css);
+@import url(coffeeMenu.css);
+
+:root {
+  --primary-color: #1a1302;
+  --default-font-color: #fff;
+  --default-backgrond-color: #fff;
+  --background-color-1: #1a1302;
+  --background-color-2: #eab28d;
+  --background-color-3: #e5a072;
+  --background-color-4: #484235;
+  --background-color-5: #382813;
+}
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+html {
+  /* 1rem = 10px if we denfine fonesize 62.5 */
+  font-size: 62.5%;
+}
 
 body {
-  font-family: "Courier New", Courier, monospace;
+  font-family: sans-serif;
   font-weight: 400;
+  color: var(--default-font-color);
+  line-height: 1.6;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 160rem;
+  font-size: 1rem;
+  margin: 0 auto;
 }
