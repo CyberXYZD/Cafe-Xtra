@@ -30,6 +30,7 @@
 @import url(herosection.css);
 @import url(coffeeMenu.css);
 @import url(advertising.css);
+@import url(mealsection.css);
 
 :root {
   --primary-color: #1a1302;
