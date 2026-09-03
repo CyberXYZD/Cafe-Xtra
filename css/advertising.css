@@ -1,0 +1,110 @@
+.adv-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+}
+.hero-left,
+.hero-right {
+  width: 50%;
+  height: 600px;
+}
+
+.adv-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  padding-top: 15rem;
+  padding-right: 10rem;
+}
+
+.adv-slogan h2 {
+  font-size: 8rem;
+  line-height: 1.2;
+  color: var(--background-color-1);
+  font-family: "Courgette", cursive;
+}
+
+.adv-slogan span {
+  color: var(--background-color-2);
+}
+
+.adv-slogan-coffee p {
+  color: var(--background-color-1);
+  font-size: 1.8rem;
+}
+
+.adv-left {
+  display: flex;
+  width: 100%;
+  margin-left: 10rem;
+  position: relative;
+}
+.adv-photo1 {
+  position: absolute;
+  width: 80%;
+  height: 90rem;
+  top: -10rem;
+}
+.adv-photo2 {
+  position: absolute;
+  top: 28rem;
+  left: 50rem;
+  z-index: 1;
+  width: 200px;
+  border: 1.5rem solid white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.adv-photo3 {
+  position: absolute;
+  top: 63rem;
+  left: -5rem;
+  z-index: 1;
+  width: 200px;
+  border: 1.5rem solid white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.adv-coffee-btn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-right: 13rem;
+  gap: 30px;
+  align-items: center;
+}
+.adv-view {
+  background-color: var(--background-color-4);
+  display: flex;
+  align-items: center;
+  border-radius: 3px;
+}
+.adv-reserve {
+  background-color: var(--background-color-2);
+  display: flex;
+  align-items: center;
+  border-radius: 3px;
+}
+
+.adv-view i,
+.adv-reserve i {
+  color: var(--default-font-color);
+  width: 4.5rem;
+  font-size: 1.5rem;
+}
+.adv-view-btn,
+.adv-reserve-btn {
+  width: 17rem;
+  height: 4.5rem;
+  border: none;
+  color: var(--default-font-color);
+  font-size: 1.5rem;
+  border-radius: 0 3px 3px 0;
+}
+
+.adv-view-btn {
+  background-color: var(--background-color-1);
+}
+.adv-reserve-btn {
+  background-color: var(--background-color-3);
+}
