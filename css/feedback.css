@@ -1,0 +1,80 @@
+.feedback-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  padding: 7rem;
+}
+
+.feedback-text {
+  width: 50%;
+  justify-content: center;
+  padding: 5rem;
+}
+.feedback-text h2 {
+  font-size: 5rem;
+  line-height: 1.2;
+  color: var(--background-color-1);
+  font-family: "Courgette", cursive;
+}
+.feedback-text span {
+  color: var(--background-color-2);
+}
+
+.feedback-text p {
+  color: var(--background-color-1);
+  font-size: 1.8rem;
+  margin-top: 4rem;
+}
+
+.feedback-customer {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-cart {
+  width: 80%;
+  border: 1.5rem solid white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.testimonial-text h3 {
+  font-size: 1.8rem;
+  font-weight: 200;
+  font-family: "Courgette", cursive;
+  color: var(--background-color-1);
+  text-align: justify;
+  padding: 2rem;
+}
+
+.customer-profile {
+  width: 100%;
+  display: flex;
+}
+
+.profile-img {
+  padding: 2rem;
+}
+.profile-img img {
+  width: 8rem;
+  border-radius: 100%;
+  border: 1px solid red;
+  padding: 5px;
+}
+
+.profile-name {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.profile-name h4 {
+  color: var(--background-color-3);
+  font-size: 1.6rem;
+}
+
+.profile-name p {
+  color: var(--background-color-1);
+  font-size: 1.4rem;
+  font-weight: 100;
+}

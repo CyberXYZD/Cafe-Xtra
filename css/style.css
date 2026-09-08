@@ -31,7 +31,7 @@
 @import url(coffeeMenu.css);
 @import url(advertising.css);
 @import url(mealsection.css);
-
+@import url(feedback.css);
 :root {
   --primary-color: #1a1302;
   --default-font-color: #fff;
