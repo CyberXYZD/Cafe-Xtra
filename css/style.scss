@@ -26,12 +26,12 @@
   2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
 */
 
-@import url(navbar.css);
-@import url(herosection.css);
-@import url(coffeeMenu.css);
-@import url(advertising.css);
-@import url(mealsection.css);
-@import url(feedback.css);
+@use "navbar";
+@use "herosection";
+@use "coffeeMenu";
+@use "advertising";
+@use "mealsection";
+@use "feedback";
 :root {
   --primary-color: #1a1302;
   --default-font-color: #fff;
