@@ -652,8 +652,13 @@
 
 .profile-name p {
   color: var(--background-color-1);
-  font-size: 1.4rem;
+  font-size: 10.4rem;
   font-weight: 100;
+}
+
+.left-slide {
+  color: var(--background-color-3);
+  background-color: red;
 }
 
 :root {
