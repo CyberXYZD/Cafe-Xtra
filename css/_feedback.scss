@@ -36,6 +36,7 @@
   width: 80%;
   border: 1.5rem solid white;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
 }
 
 .testimonial-text h3 {
@@ -75,11 +76,33 @@
 
 .profile-name p {
   color: var(--background-color-1);
-  font-size: 10.4rem;
+  font-size: 1.8rem;
   font-weight: 100;
 }
 
+.left-slide,
+.right-slide {
+  color: var(--background-color-1);
+  width: 5rem;
+  height: 5rem;
+  background-color: var(--background-color-6);
+  text-align: center;
+  font-size: 1.6rem;
+  border-radius: 5px;
+  gap: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .left-slide {
-  color: var(--background-color-3);
-  background-color: red;
+  position: absolute;
+  top: 45%;
+  left: -7%;
+  opacity: 0.5;
+}
+.right-slide {
+  position: absolute;
+  top: 45%;
+  right: -7%;
 }

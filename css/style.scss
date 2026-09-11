@@ -32,6 +32,7 @@
 @use "advertising";
 @use "mealsection";
 @use "feedback";
+@use "_summary";
 :root {
   --primary-color: #1a1302;
   --default-font-color: #fff;
@@ -42,6 +43,7 @@
   --background-color-3: #e5a072;
   --background-color-4: #484235;
   --background-color-5: #382813;
+  --background-color-6: #e5a072;
 }
 * {
   margin: 0;

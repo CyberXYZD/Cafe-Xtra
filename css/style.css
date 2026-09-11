@@ -612,6 +612,7 @@
   width: 80%;
   border: 1.5rem solid white;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
 }
 
 .testimonial-text h3 {
@@ -652,13 +653,97 @@
 
 .profile-name p {
   color: var(--background-color-1);
-  font-size: 10.4rem;
+  font-size: 1.8rem;
   font-weight: 100;
 }
 
+.left-slide,
+.right-slide {
+  color: var(--background-color-1);
+  width: 5rem;
+  height: 5rem;
+  background-color: var(--background-color-6);
+  text-align: center;
+  font-size: 1.6rem;
+  border-radius: 5px;
+  gap: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .left-slide {
+  position: absolute;
+  top: 45%;
+  left: -7%;
+  opacity: 0.5;
+}
+
+.right-slide {
+  position: absolute;
+  top: 45%;
+  right: -7%;
+}
+
+.summary-section {
+  width: 100%;
+  height: auto;
+  background-color: var(--background-color-1);
+  padding: 12rem;
+}
+
+.summarize-slogan {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12rem;
+}
+
+.summarizehead {
+  flex-basis: 30%;
+  font-size: 3.5rem;
+  line-height: 1.4;
+}
+
+.summarizehead span {
+  color: var(--background-color-2);
+  font-family: "Courgette", cursive;
+}
+
+.summarize-text {
+  flex-basis: 70%;
+  font-size: 1.8rem;
+  padding-left: 10rem;
+}
+
+.sharing {
+  margin-top: 7%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.Sybllus {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.Sybllus h2 {
+  font-size: 7.4rem;
+  text-align: center;
+}
+
+.Sybllus span {
   color: var(--background-color-3);
-  background-color: red;
+  font-size: 4.4rem;
+  font-family: "Courgette", cursive;
+}
+
+.Sybllus p {
+  font-size: 1.5rem;
+  text-align: center;
 }
 
 :root {
@@ -671,6 +756,7 @@
   --background-color-3: #e5a072;
   --background-color-4: #484235;
   --background-color-5: #382813;
+  --background-color-6: #e5a072;
 }
 
 * {
