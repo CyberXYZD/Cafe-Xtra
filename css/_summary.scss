@@ -27,16 +27,17 @@
 }
 
 .sharing {
-  margin-top: 7%;
+  height: 30rem;
   display: flex;
   justify-content: space-around;
   align-items: center;
 }
 
 .Sybllus {
+  width: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  position: relative;
 }
 .Sybllus h2 {
   font-size: 7.4rem;
@@ -46,8 +47,72 @@
   color: var(--background-color-3);
   font-size: 4.4rem;
   font-family: "Courgette", cursive;
+  position: relative;
+  left: -2rem;
+  top: 0;
+}
+
+.Sybllus .k-symbol {
+  position: relative;
+  left: -1rem;
+  top: -0.5rem;
 }
 .Sybllus p {
   font-size: 1.5rem;
-  text-align: center;
+  position: relative;
+  top: -2rem;
+  left: 9.5rem;
+  display: block;
 }
+
+.summarize-image {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  position: relative;
+}
+
+.disply-left,
+.disply-right {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  gap: 20px;
+}
+
+.disply-left img {
+  width: 80%;
+}
+
+.disply-middle {
+  width: 40%;
+}
+.disply-middle img {
+  width: 100%;
+  height: 63rem;
+}
+
+.disply-right {
+  width: 30%;
+}
+.disply-right img {
+  width: 80%;
+}
+// .res-photo {
+//   width: 30rem;
+//   position: absolute;
+// }
+// .sumimg2 {
+//   top: 33rem;
+// }
+
+// .sumimg3 {
+//   width: 47%;
+//   height: 63rem;
+//   left: 32rem;
+// }
+// .sumimg4 {
+//   left: 94rem;
+// }
