@@ -32,7 +32,9 @@
 @use "advertising";
 @use "mealsection";
 @use "feedback";
-@use "_summary";
+@use "summary";
+
+@use "contact";
 :root {
   --primary-color: #1a1302;
   --default-font-color: #fff;
